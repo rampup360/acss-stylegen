@@ -1,0 +1,65 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+
+# -------------------------
+# Virtual environments
+# -------------------------
+.venv/
+venv/
+ENV/
+env/
+
+# -------------------------
+# Environment variables / secrets
+# -------------------------
+.env
+.env.*
+!.env.example
+
+# -------------------------
+# Build / distribution
+# -------------------------
+build/
+dist/
+wheelhouse/
+
+# -------------------------
+# Test / coverage
+# -------------------------
+.coverage
+coverage.xml
+htmlcov/
+.pytest_cache/
+
+# -------------------------
+# Logs / debug output
+# -------------------------
+*.log
+debug.log
+
+# -------------------------
+# OS / Editor junk
+# -------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# -------------------------
+# Node / frontend (just in case)
+# -------------------------
+node_modules/
+
+# -------------------------
+# Qdrant / local data (if added later)
+# -------------------------
+qdrant_storage/
+
