@@ -1,0 +1,11 @@
+[project]
+name = "acss-stylegen"
+version = "0.2.1"
+description = "ACSS-aware scoped stylesheet generator"
+requires-python = ">=3.9"
+
+[project.scripts]
+acss-stylegen = "acss_stylegen.cli:main"
+
+[tool.setuptools]
+packages = ["acss_stylegen"]

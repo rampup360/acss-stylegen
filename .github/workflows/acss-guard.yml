@@ -1,0 +1,25 @@
+name: ACSS Guard
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  acss-guard:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install tool
+        run: |
+          pip install -e .
+
+      - name: Run ACSS guard
+        run: |
+          acss-stylegen --file ./html/agp-agent-order-entry.html --strict
+

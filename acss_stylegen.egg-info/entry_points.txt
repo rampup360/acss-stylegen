@@ -1,0 +1,2 @@
+[console_scripts]
+acss-stylegen = acss_stylegen.cli:main

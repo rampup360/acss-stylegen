@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: acss-stylegen
+Version: 0.2.1
+Summary: ACSS-aware scoped stylesheet generator
+Requires-Python: >=3.9
+License-File: LICENSE
+Dynamic: license-file
